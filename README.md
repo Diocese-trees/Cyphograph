@@ -1,6 +1,8 @@
 # Cyphograph
 
-> **Cyphograph** is an AI-first forensic writing analyzer and reverse-humanizer built for university knowledge-testing assessments. It scans essays, short-answer exams, and take-home responses—with or without reference sources—to surface hidden LLM structural skeletons, epistemic flatness, and post-processed ("humanized") artifacts while protecting ESL and formal academic writers from false positives.
+> **Cyphograph** is an AI-first forensic writing analyzer and reverse-humanizer built for university knowledge-testing assessments—and a future local-first (AI & non-AI enabled) tool to detect whether slop was left behind by a humanizer. It scans essays, short-answer exams, and take-home responses—with or without reference sources—to surface hidden LLM structural skeletons, epistemic flatness, and post-processed ("humanized") artifacts while protecting ESL and formal academic writers from false positives.
+>
+> **Core Ethos:** *Write your own content. Don't rely heavily on AI to draft, restructure, and then strip AI just to reimprint your voice.*
 
 ## Features
 - **Reverse-Humanizer Detection:** Looks past injected contractions, synonym swaps, and surface typos to flag intact LLM macro-structures (symmetrical 3-part triads, hollow topic sentences, and register whiplash).
