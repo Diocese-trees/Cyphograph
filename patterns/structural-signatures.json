@@ -1,0 +1,21 @@
+{
+  "thresholds": {
+    "burstiness_cv_low_ai": 0.35,
+    "em_dash_per_100_words_high": 1.2,
+    "paragraph_length_cv_low_ai": 0.25,
+    "min_words_for_high_confidence": 300,
+    "min_words_for_medium_confidence": 120
+  },
+  "structural_regexes": {
+    "throat_clearing_openers": [
+      "^(?:In|Throughout) (?:the|today's|modern|recent) (?:realm|era|world|history|landscape) of",
+      "^[A-Z][a-z]+ (?:is|are) (?:a|an) (?:crucial|essential|fundamental|pivotal|key) (?:aspect|component|element|part) of"
+    ],
+    "symmetrical_triads": [
+      "\\b(?:firstly|first),\\b[\\s\\S]{10,120}\\b(?:secondly|second),\\b[\\s\\S]{10,120}\\b(?:thirdly|third|finally),\\b"
+    ],
+    "neat_bow_conclusions": [
+      "\\b(?:In conclusion|To summarize|Ultimately|In essence),\\b[\\s\\S]{10,150}\\b(?:crucial|essential|vital|important|imperative)\\b"
+    ]
+  }
+}
