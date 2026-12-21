@@ -67,3 +67,26 @@ Informed by **SlopTotal** (`pablocaeg/sloptotal`, Dec 2026) and the **Cyphograph
    - Like SlopTotal's inspectable engine votes, list the exact **converging signals** (e.g., Register Whiplash, Macro-Skeleton 3-part symmetry, Epistemic Flatness, or Source-Drift tags) with **verbatim quotes**—plus any **protective counter-evidence** (ESL/PK-UK-Hybrid morphology, asymmetric mastery).
 4. **Mandatory Human-in-the-Loop Next Step:**
    - Every flagged submission (`score >= 46`) must include **2–3 targeted oral follow-up questions** grounded in specific claims from the student's text.
+
+---
+
+## Transferred from SlopTotal (Universal LLM Mode — No Heavy Models Required)
+
+These patterns from `Diocese-trees/sloptotal` work inside **any LLM** (Gemini Web, Antigravity, Claude, ChatGPT) without needing 10 GB of local neural weights:
+
+1. **Fast-First Triage:** Always run lightweight checks first (word count gate `< 250`w, zero-width/homoglyph check, phrase & triad scan) before deep epistemic or source-drift analysis.
+2. **Explicit Uncertainty Band (`35–65`):** Treat scores between `35` and `65` as **UNCERTAIN** (mirroring SlopTotal's `UNCERTAIN = (35.0, 65.0)`). Never force a binary AI/Human call inside this band.
+3. **Inspectable Signal Vote Table:** Output a per-dimension vote table (mirroring SlopTotal's engine-by-engine breakdown):
+
+| Dimension | Vote (`Human` / `Uncertain` / `AI`) | Evidence Quote |
+| :--- | :---: | :--- |
+| Lexical & Register Whiplash | `...` | `"..."` |
+| Syntactic & Rhythm | `...` | `"..."` |
+| Macro-Skeleton & Triads | `...` | `"..."` |
+| Epistemic Depth | `...` | `"..."` |
+| Source Attribution *(if provided)* | `...` | `"..."` |
+
+### Few-Shot Calibration Examples
+- **Likely Human (`0–20`):** *"Linux doesn't run banker's algorithm on every malloc—that would kill throughput. Kernel devs mostly rely on lock ordering and accept that a buggy driver can hang a subsystem."* → Concrete mechanism, asymmetric depth, zero throat-clearing.
+- **Uncertain / ESL Protected (`35–65`):** *"Furthermore, central bank raises interest rate to control inflation. In conclusion, this policy is very important for economic stability."* → Textbook transitions + article omission, but no 3-part AI macro-skeleton; apply ESL Protective Attenuation.
+- **Humanized AI (`46–75`):** *"Deadlocks are a big deal... It's not just a theoretical bug, it's a real bottleneck. First, prevention... Second, avoidance... Third, detection... Ultimately, balancing these trade-offs is crucial."* → Casual opener + contraction (`It's`) layered over intact 3-part triad + `"not just X, it's Y"` + neat-bow `"Ultimately... crucial"`.
