@@ -51,3 +51,19 @@ Always return:
 3. **Signal Breakdown:** Top 3–5 concrete indicators with exact quotes from the text.
 4. **Humanizing / Counter-Evidence:** Any genuine human signals observed.
 5. **Recommended Next Step (for instructors):** e.g., ask 2 targeted oral follow-up questions on specific claims in the text.
+
+---
+
+## Strategic Reporting Plan (Calibrated Triage Protocol)
+
+Informed by **SlopTotal** (`pablocaeg/sloptotal`, Dec 2026) and the **Cyphograph Technical Research Report**:
+
+1. **Gate First, Score Second:**
+   - Run Unicode normalization/integrity checks first (strip `Cf` zero-width chars, flag homoglyph token-shattering).
+   - Enforce a hard length gate: `< 250` words emits `INSUFFICIENT_LENGTH_ABSTAIN` for stylistic authorship scoring (while still allowing **Source-Drift** checks if readings are provided).
+2. **Report a Calibrated Band, Not a Binary Accusation:**
+   - Never output a raw "AI / Not AI" verdict. Report the `0–100` band, **Uncertainty Zone (`35–65`)** when signals conflict or text is short/edited, and **Confidence Level**.
+3. **Engine-by-Engine / Dimension-by-Dimension Transparency:**
+   - Like SlopTotal's inspectable engine votes, list the exact **converging signals** (e.g., Register Whiplash, Macro-Skeleton 3-part symmetry, Epistemic Flatness, or Source-Drift tags) with **verbatim quotes**—plus any **protective counter-evidence** (ESL/PK-UK-Hybrid morphology, asymmetric mastery).
+4. **Mandatory Human-in-the-Loop Next Step:**
+   - Every flagged submission (`score >= 46`) must include **2–3 targeted oral follow-up questions** grounded in specific claims from the student's text.
